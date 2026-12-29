@@ -1,0 +1,12 @@
+name: Smoke Test
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Smoke
+        run: |
+          echo "Actions smoke test OK"
+          date
