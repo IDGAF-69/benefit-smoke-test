@@ -1,28 +1,19 @@
 {
-  "fetched_at": "2026-12-29T15:46:45.925596+00:00",
+  "fetched_at": "2026-12-30T22:15:09.615790+00:00",
   "epic": [
     {
-      "title": "Alien: Isolation",
-      "url": "https://store.epicgames.com/en-US/p/alien-isolation",
-      "status": "current",
-      "starts_at": "2026-12-28T16:00:00.000Z",
-      "ends_at": "2026-12-29T16:00:00.000Z",
-      "original_price": null,
-      "source": "epic-freeGamesPromotions"
-    },
-    {
-      "title": "The Survivalists",
-      "url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
-      "status": "upcoming",
-      "starts_at": "2026-12-29T16:00:00.000Z",
-      "ends_at": "2026-12-30T16:00:00.000Z",
-      "original_price": null,
-      "source": "epic-freeGamesPromotions"
-    },
-    {
-      "title": "Mystery Game 15 - Holiday Sale 2026",
+      "title": "Mystery Game 16 - Holiday Sale 2026",
       "url": "https://store.epicgames.com/en-US/p/[]",
       "status": "upcoming",
+      "starts_at": "2026-12-31T16:00:00.000Z",
+      "ends_at": "2027-01-07T16:00:00.000Z",
+      "original_price": null,
+      "source": "epic-freeGamesPromotions"
+    },
+    {
+      "title": "Another Crab's Treasure",
+      "url": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46",
+      "status": "current",
       "starts_at": "2026-12-30T16:00:00.000Z",
       "ends_at": "2026-12-31T16:00:00.000Z",
       "original_price": null,
@@ -57,18 +48,6 @@
     },
     {
       "rank": 3,
-      "title": "国家网络身份认证",
-      "url": "https://apps.apple.com/cn/app/%E5%9B%BD%E5%AE%B6%E7%BD%91%E7%BB%9C%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81/id1588080869?uo=2",
-      "category": "工具",
-      "artist": "中华人民共和国公安部",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-cn"
-    },
-    {
-      "rank": 4,
       "title": "红果短剧 - 好内容多品类随心看",
       "url": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7-%E5%A5%BD%E5%86%85%E5%AE%B9%E5%A4%9A%E5%93%81%E7%B1%BB%E9%9A%8F%E5%BF%83%E7%9C%8B/id6451407032?uo=2",
       "category": "娱乐",
@@ -80,11 +59,11 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 5,
-      "title": "WorkBuddy - AI 办公我帮你",
-      "url": "https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913?uo=2",
+      "rank": 4,
+      "title": "国家网络身份认证",
+      "url": "https://apps.apple.com/cn/app/%E5%9B%BD%E5%AE%B6%E7%BD%91%E7%BB%9C%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81/id1588080869?uo=2",
       "category": "工具",
-      "artist": "Tencent Technology (Shanghai) Company Limited",
+      "artist": "中华人民共和国公安部",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -92,19 +71,7 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 6,
-      "title": "电子税务局",
-      "url": "https://apps.apple.com/cn/app/%E7%94%B5%E5%AD%90%E7%A8%8E%E5%8A%A1%E5%B1%80/id6468941332?uo=2",
-      "category": "财务",
-      "artist": "State Administration of Taxation",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-cn"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "芒果TV",
       "url": "https://apps.apple.com/cn/app/%E8%8A%92%E6%9E%9Ctv/id629774477?uo=2",
       "category": "娱乐",
@@ -116,7 +83,7 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "豆包 - 生活工作 AI 助手",
       "url": "https://apps.apple.com/cn/app/%E8%B1%86%E5%8C%85-%E7%94%9F%E6%B4%BB%E5%B7%A5%E4%BD%9C-ai-%E5%8A%A9%E6%89%8B/id6459478672?uo=2",
       "category": "效率",
@@ -128,19 +95,7 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 9,
-      "title": "千问 - 阿里AI助手",
-      "url": "https://apps.apple.com/cn/app/%E5%8D%83%E9%97%AE-%E9%98%BF%E9%87%8Cai%E5%8A%A9%E6%89%8B/id6466733523?uo=2",
-      "category": "效率",
-      "artist": "Shanghai Zhixin Puhui Technology Co., Ltd.",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-cn"
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "title": "汽水音乐 - 随时听好歌",
       "url": "https://apps.apple.com/cn/app/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90-%E9%9A%8F%E6%97%B6%E5%90%AC%E5%A5%BD%E6%AD%8C/id1605585211?uo=2",
       "category": "音乐",
@@ -152,7 +107,19 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 11,
+      "rank": 8,
+      "title": "WorkBuddy - AI 办公我帮你",
+      "url": "https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913?uo=2",
+      "category": "工具",
+      "artist": "Tencent Technology (Shanghai) Company Limited",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-cn"
+    },
+    {
+      "rank": 9,
       "title": "中国移动（手机营业厅）",
       "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8-%E6%89%8B%E6%9C%BA%E8%90%A5%E4%B8%9A%E5%8E%85/id583700738?uo=2",
       "category": "工具",
@@ -164,9 +131,21 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 12,
-      "title": "个人税费",
-      "url": "https://apps.apple.com/cn/app/%E4%B8%AA%E4%BA%BA%E7%A8%8E%E8%B4%B9/id1436002627?uo=2",
+      "rank": 10,
+      "title": "千问 - 阿里AI助手",
+      "url": "https://apps.apple.com/cn/app/%E5%8D%83%E9%97%AE-%E9%98%BF%E9%87%8Cai%E5%8A%A9%E6%89%8B/id6466733523?uo=2",
+      "category": "效率",
+      "artist": "Shanghai Zhixin Puhui Technology Co., Ltd.",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-cn"
+    },
+    {
+      "rank": 11,
+      "title": "电子税务局",
+      "url": "https://apps.apple.com/cn/app/%E7%94%B5%E5%AD%90%E7%A8%8E%E5%8A%A1%E5%B1%80/id6468941332?uo=2",
       "category": "财务",
       "artist": "State Administration of Taxation",
       "price": "Free",
@@ -176,7 +155,7 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "剪映 - 抖音官方AI创作神器",
       "url": "https://apps.apple.com/cn/app/%E5%89%AA%E6%98%A0-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9ai%E5%88%9B%E4%BD%9C%E7%A5%9E%E5%99%A8/id1458072671?uo=2",
       "category": "摄影与录像",
@@ -188,7 +167,7 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "title": "云闪付-银行业统一移动支付App",
       "url": "https://apps.apple.com/cn/app/%E4%BA%91%E9%97%AA%E4%BB%98-%E9%93%B6%E8%A1%8C%E4%B8%9A%E7%BB%9F%E4%B8%80%E7%A7%BB%E5%8A%A8%E6%94%AF%E4%BB%98app/id600273928?uo=2",
       "category": "财务",
@@ -200,10 +179,22 @@
       "source": "itunes-rss-cn"
     },
     {
+      "rank": 14,
+      "title": "个人税费",
+      "url": "https://apps.apple.com/cn/app/%E4%B8%AA%E4%BA%BA%E7%A8%8E%E8%B4%B9/id1436002627?uo=2",
+      "category": "财务",
+      "artist": "State Administration of Taxation",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-cn"
+    },
+    {
       "rank": 15,
-      "title": "抖省省 - 抖音官方团购平台",
-      "url": "https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766?uo=2",
-      "category": "购物",
+      "title": "多闪",
+      "url": "https://apps.apple.com/cn/app/%E5%A4%9A%E9%97%AA/id1435602536?uo=2",
+      "category": "社交",
       "artist": "Beijing Douyin Technology Co., Ltd.",
       "price": "Free",
       "original_price": null,
@@ -213,9 +204,9 @@
     },
     {
       "rank": 16,
-      "title": "多闪",
-      "url": "https://apps.apple.com/cn/app/%E5%A4%9A%E9%97%AA/id1435602536?uo=2",
-      "category": "社交",
+      "title": "抖省省 - 抖音官方团购平台",
+      "url": "https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766?uo=2",
+      "category": "购物",
       "artist": "Beijing Douyin Technology Co., Ltd.",
       "price": "Free",
       "original_price": null,
@@ -261,10 +252,10 @@
     },
     {
       "rank": 20,
-      "title": "阿里巴巴(1688)-货源批发采购进货市场",
-      "url": "https://apps.apple.com/cn/app/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-1688-%E8%B4%A7%E6%BA%90%E6%89%B9%E5%8F%91%E9%87%87%E8%B4%AD%E8%BF%9B%E8%B4%A7%E5%B8%82%E5%9C%BA/id507097717?uo=2",
-      "category": "购物",
-      "artist": "杭州阿里巴巴广告有限公司",
+      "title": "椰子相机 - 打开就拍，拍完就发",
+      "url": "https://apps.apple.com/cn/app/%E6%A4%B0%E5%AD%90%E7%9B%B8%E6%9C%BA-%E6%89%93%E5%BC%80%E5%B0%B1%E6%8B%8D-%E6%8B%8D%E5%AE%8C%E5%B0%B1%E5%8F%91/id6760764666?uo=2",
+      "category": "摄影与录像",
+      "artist": "照熠信息科技(上海)有限公司",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -273,10 +264,10 @@
     },
     {
       "rank": 21,
-      "title": "滴滴-打车骑车顺风车火车票租车代驾送货加油充电",
-      "url": "https://apps.apple.com/cn/app/%E6%BB%B4%E6%BB%B4-%E6%89%93%E8%BD%A6%E9%AA%91%E8%BD%A6%E9%A1%BA%E9%A3%8E%E8%BD%A6%E7%81%AB%E8%BD%A6%E7%A5%A8%E7%A7%9F%E8%BD%A6%E4%BB%A3%E9%A9%BE%E9%80%81%E8%B4%A7%E5%8A%A0%E6%B2%B9%E5%85%85%E7%94%B5/id554499054?uo=2",
-      "category": "旅游",
-      "artist": "滴滴出行(北京)网络平台技术有限公司",
+      "title": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+      "url": "https://apps.apple.com/cn/app/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4-%E7%83%AD%E9%97%A8%E6%BC%AB%E5%89%A7%E5%85%A8%E6%9C%AC%E5%B0%8F%E8%AF%B4%E7%94%B5%E5%AD%90%E4%B9%A6%E9%98%85%E8%AF%BB%E5%99%A8/id1468454200?uo=2",
+      "category": "图书",
+      "artist": "Beijing Zhending Technology Co., Ltd.",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -285,6 +276,18 @@
     },
     {
       "rank": 22,
+      "title": "高德地图-高德打车,导航公交地铁出行",
+      "url": "https://apps.apple.com/cn/app/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE-%E9%AB%98%E5%BE%B7%E6%89%93%E8%BD%A6-%E5%AF%BC%E8%88%AA%E5%85%AC%E4%BA%A4%E5%9C%B0%E9%93%81%E5%87%BA%E8%A1%8C/id461703208?uo=2",
+      "category": "导航",
+      "artist": "AutoNavi Information Technology Co. Ltd.",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-cn"
+    },
+    {
+      "rank": 23,
       "title": "京东-又好又便宜",
       "url": "https://apps.apple.com/cn/app/%E4%BA%AC%E4%B8%9C-%E5%8F%88%E5%A5%BD%E5%8F%88%E4%BE%BF%E5%AE%9C/id414245413?uo=2",
       "category": "购物",
@@ -296,23 +299,11 @@
       "source": "itunes-rss-cn"
     },
     {
-      "rank": 23,
-      "title": "交管12123",
-      "url": "https://apps.apple.com/cn/app/%E4%BA%A4%E7%AE%A112123/id1039727169?uo=2",
-      "category": "生活",
-      "artist": "公安部交通管理科学研究所",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-cn"
-    },
-    {
       "rank": 24,
-      "title": "中国农业银行",
-      "url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%B8%9A%E9%93%B6%E8%A1%8C/id515651240?uo=2",
-      "category": "财务",
-      "artist": "中国农业银行",
+      "title": "醒图 - 全能修图神器",
+      "url": "https://apps.apple.com/cn/app/%E9%86%92%E5%9B%BE-%E5%85%A8%E8%83%BD%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8/id1500526240?uo=2",
+      "category": "摄影与录像",
+      "artist": "深圳市脸萌科技有限公司",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -321,10 +312,10 @@
     },
     {
       "rank": 25,
-      "title": "番茄小说 - 热门漫剧全本小说电子书阅读器",
-      "url": "https://apps.apple.com/cn/app/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4-%E7%83%AD%E9%97%A8%E6%BC%AB%E5%89%A7%E5%85%A8%E6%9C%AC%E5%B0%8F%E8%AF%B4%E7%94%B5%E5%AD%90%E4%B9%A6%E9%98%85%E8%AF%BB%E5%99%A8/id1468454200?uo=2",
-      "category": "图书",
-      "artist": "Beijing Zhending Technology Co., Ltd.",
+      "title": "腾讯会议-多人实时视频会议软件",
+      "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E4%BC%9A%E8%AE%AE-%E5%A4%9A%E4%BA%BA%E5%AE%9E%E6%97%B6%E8%A7%86%E9%A2%91%E4%BC%9A%E8%AE%AE%E8%BD%AF%E4%BB%B6/id1484048379?uo=2",
+      "category": "商务",
+      "artist": "Tencent Technology (Shanghai) Company Limited",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -347,10 +338,10 @@
     },
     {
       "rank": 2,
-      "title": "紅果短劇 - 好內容多品類隨心看",
-      "url": "https://apps.apple.com/tw/app/%E7%B4%85%E6%9E%9C%E7%9F%AD%E5%8A%87-%E5%A5%BD%E5%85%A7%E5%AE%B9%E5%A4%9A%E5%93%81%E9%A1%9E%E9%9A%A8%E5%BF%83%E7%9C%8B/id6451407032?uo=2",
-      "category": "娛樂",
-      "artist": "Beijing Bimo Liuxiang Technology Co., Ltd.",
+      "title": "LINE Pay - 支付體驗 煥然一新",
+      "url": "https://apps.apple.com/tw/app/line-pay-%E6%94%AF%E4%BB%98%E9%AB%94%E9%A9%97-%E7%85%A5%E7%84%B6%E4%B8%80%E6%96%B0/id1563230455?uo=2",
+      "category": "財經",
+      "artist": "LINE Pay Taiwan Limited",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -371,6 +362,30 @@
     },
     {
       "rank": 4,
+      "title": "紅果短劇 - 好內容多品類隨心看",
+      "url": "https://apps.apple.com/tw/app/%E7%B4%85%E6%9E%9C%E7%9F%AD%E5%8A%87-%E5%A5%BD%E5%85%A7%E5%AE%B9%E5%A4%9A%E5%93%81%E9%A1%9E%E9%9A%A8%E5%BF%83%E7%9C%8B/id6451407032?uo=2",
+      "category": "娛樂",
+      "artist": "Beijing Bimo Liuxiang Technology Co., Ltd.",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 5,
+      "title": "Retro — 與朋友分享照片",
+      "url": "https://apps.apple.com/tw/app/retro-%E8%88%87%E6%9C%8B%E5%8F%8B%E5%88%86%E4%BA%AB%E7%85%A7%E7%89%87/id6443709020?uo=2",
+      "category": "照片和影片",
+      "artist": "Lone Palm Labs, Inc.",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 6,
       "title": "Shardee | 1秒Vlog相機",
       "url": "https://apps.apple.com/tw/app/shardee-1%E7%A7%92vlog%E7%9B%B8%E6%A9%9F/id6739505769?uo=2",
       "category": "照片和影片",
@@ -382,91 +397,7 @@
       "source": "itunes-rss-tw"
     },
     {
-      "rank": 5,
-      "title": "烏白",
-      "url": "https://apps.apple.com/tw/app/%E7%83%8F%E7%99%BD/id6850205187?uo=2",
-      "category": "照片和影片",
-      "artist": "LIAO YI TING",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 6,
-      "title": "Claude by Anthropic",
-      "url": "https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684?uo=2",
-      "category": "生產力工具",
-      "artist": "Anthropic PBC",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
       "rank": 7,
-      "title": "NetShort - 熱門短劇盡情觀賞",
-      "url": "https://apps.apple.com/tw/app/netshort-%E7%86%B1%E9%96%80%E7%9F%AD%E5%8A%87%E7%9B%A1%E6%83%85%E8%A7%80%E8%B3%9E/id6504849169?uo=2",
-      "category": "娛樂",
-      "artist": "NETSTORY PTE. LTD.",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 8,
-      "title": "土銀行動銀行",
-      "url": "https://apps.apple.com/tw/app/%E5%9C%9F%E9%8A%80%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8C/id1301131992?uo=2",
-      "category": "財經",
-      "artist": "臺灣土地銀行",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 9,
-      "title": "ReelShort - 全網熱門短劇盡情觀賞",
-      "url": "https://apps.apple.com/tw/app/reelshort-%E5%85%A8%E7%B6%B2%E7%86%B1%E9%96%80%E7%9F%AD%E5%8A%87%E7%9B%A1%E6%83%85%E8%A7%80%E8%B3%9E/id1636235979?uo=2",
-      "category": "娛樂",
-      "artist": "NewLeaf Publishing",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 10,
-      "title": "Google Gemini",
-      "url": "https://apps.apple.com/tw/app/google-gemini/id6477489729?uo=2",
-      "category": "生產力工具",
-      "artist": "Google",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 11,
-      "title": "ChatGPT",
-      "url": "https://apps.apple.com/tw/app/chatgpt/id6448311069?uo=2",
-      "category": "生產力工具",
-      "artist": "OpenAI OpCo, LLC",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 12,
       "title": "Taiwan PASS",
       "url": "https://apps.apple.com/tw/app/taiwan-pass/id6472249629?uo=2",
       "category": "旅遊",
@@ -478,11 +409,71 @@
       "source": "itunes-rss-tw"
     },
     {
-      "rank": 13,
-      "title": "lull - 行事曆與小工具",
-      "url": "https://apps.apple.com/tw/app/lull-%E8%A1%8C%E4%BA%8B%E6%9B%86%E8%88%87%E5%B0%8F%E5%B7%A5%E5%85%B7/id6830315537?uo=2",
+      "rank": 8,
+      "title": "烏白",
+      "url": "https://apps.apple.com/tw/app/%E7%83%8F%E7%99%BD/id6850205187?uo=2",
+      "category": "照片和影片",
+      "artist": "LIAO YI TING",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 9,
+      "title": "Claude by Anthropic",
+      "url": "https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684?uo=2",
       "category": "生產力工具",
-      "artist": "Momoka Shiramizu",
+      "artist": "Anthropic PBC",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 10,
+      "title": "翻譯 AI: 語音與拍照",
+      "url": "https://apps.apple.com/tw/app/%E7%BF%BB%E8%AD%AF-ai-%E8%AA%9E%E9%9F%B3%E8%88%87%E6%8B%8D%E7%85%A7/id6740012904?uo=2",
+      "category": "參考",
+      "artist": "Hong Kong Wenzel Limited",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 11,
+      "title": "土銀行動銀行",
+      "url": "https://apps.apple.com/tw/app/%E5%9C%9F%E9%8A%80%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8C/id1301131992?uo=2",
+      "category": "財經",
+      "artist": "臺灣土地銀行",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 12,
+      "title": "ChatGPT",
+      "url": "https://apps.apple.com/tw/app/chatgpt/id6448311069?uo=2",
+      "category": "生產力工具",
+      "artist": "OpenAI OpCo, LLC",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 13,
+      "title": "Google Gemini",
+      "url": "https://apps.apple.com/tw/app/google-gemini/id6477489729?uo=2",
+      "category": "生產力工具",
+      "artist": "Google",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -503,10 +494,10 @@
     },
     {
       "rank": 15,
-      "title": "LINE Pay - 支付體驗 煥然一新",
-      "url": "https://apps.apple.com/tw/app/line-pay-%E6%94%AF%E4%BB%98%E9%AB%94%E9%A9%97-%E7%85%A5%E7%84%B6%E4%B8%80%E6%96%B0/id1563230455?uo=2",
-      "category": "財經",
-      "artist": "LINE Pay Taiwan Limited",
+      "title": "NetShort - 熱門短劇盡情觀賞",
+      "url": "https://apps.apple.com/tw/app/netshort-%E7%86%B1%E9%96%80%E7%9F%AD%E5%8A%87%E7%9B%A1%E6%83%85%E8%A7%80%E8%B3%9E/id6504849169?uo=2",
+      "category": "娛樂",
+      "artist": "NETSTORY PTE. LTD.",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -515,10 +506,10 @@
     },
     {
       "rank": 16,
-      "title": "翻譯 AI: 語音與拍照",
-      "url": "https://apps.apple.com/tw/app/%E7%BF%BB%E8%AD%AF-ai-%E8%AA%9E%E9%9F%B3%E8%88%87%E6%8B%8D%E7%85%A7/id6740012904?uo=2",
-      "category": "參考",
-      "artist": "Hong Kong Wenzel Limited",
+      "title": "bitchat mesh",
+      "url": "https://apps.apple.com/tw/app/bitchat-mesh/id6748219622?uo=2",
+      "category": "社交",
+      "artist": "permissionless tech, llc",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -539,18 +530,6 @@
     },
     {
       "rank": 18,
-      "title": "HBO Max：串流播放電視節目和電影",
-      "url": "https://apps.apple.com/tw/app/hbo-max-%E4%B8%B2%E6%B5%81%E6%92%AD%E6%94%BE%E9%9B%BB%E8%A6%96%E7%AF%80%E7%9B%AE%E5%92%8C%E9%9B%BB%E5%BD%B1/id1666653815?uo=2",
-      "category": "娛樂",
-      "artist": "WarnerMedia Global Digital Services, LLC",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 19,
       "title": "台海戰爭逃報報",
       "url": "https://apps.apple.com/tw/app/%E5%8F%B0%E6%B5%B7%E6%88%B0%E7%88%AD%E9%80%83%E5%A0%B1%E5%A0%B1/id6748058851?uo=2",
       "category": "工具程式",
@@ -562,43 +541,19 @@
       "source": "itunes-rss-tw"
     },
     {
+      "rank": 19,
+      "title": "Edits: 影片編輯器",
+      "url": "https://apps.apple.com/tw/app/edits-%E5%BD%B1%E7%89%87%E7%B7%A8%E8%BC%AF%E5%99%A8/id6738967378?uo=2",
+      "category": "照片和影片",
+      "artist": "Instagram, Inc.",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
       "rank": 20,
-      "title": "Richart",
-      "url": "https://apps.apple.com/tw/app/richart/id1079733142?uo=2",
-      "category": "財經",
-      "artist": "Taishin International Bank",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 21,
-      "title": "台新銀行【行動銀行】",
-      "url": "https://apps.apple.com/tw/app/%E5%8F%B0%E6%96%B0%E9%8A%80%E8%A1%8C-%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8C/id388917170?uo=2",
-      "category": "財經",
-      "artist": "Taishin International Bank",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 22,
-      "title": "萬家福 PROSPERiTY PLAZA",
-      "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326?uo=2",
-      "category": "購物",
-      "artist": "Uni-Prosperity Lifestyle Corp.",
-      "price": "Free",
-      "original_price": null,
-      "ends_at": null,
-      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
-      "source": "itunes-rss-tw"
-    },
-    {
-      "rank": 23,
       "title": "bilibili-追番追劇彈幕",
       "url": "https://apps.apple.com/tw/app/bilibili-%E8%BF%BD%E7%95%AA%E8%BF%BD%E5%8A%87%E5%BD%88%E5%B9%95/id1517062289?uo=2",
       "category": "娛樂",
@@ -610,11 +565,47 @@
       "source": "itunes-rss-tw"
     },
     {
-      "rank": 24,
-      "title": "GU Taiwan",
-      "url": "https://apps.apple.com/tw/app/gu-taiwan/id1448665971?uo=2",
+      "rank": 21,
+      "title": "萬家福 PROSPERiTY PLAZA",
+      "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326?uo=2",
       "category": "購物",
-      "artist": "G.U.CO.,LTD",
+      "artist": "Uni-Prosperity Lifestyle Corp.",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 22,
+      "title": "Microsoft Authenticator",
+      "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458?uo=2",
+      "category": "生產力工具",
+      "artist": "Microsoft Corporation",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 23,
+      "title": "Richart",
+      "url": "https://apps.apple.com/tw/app/richart/id1079733142?uo=2",
+      "category": "財經",
+      "artist": "Taishin International Bank",
+      "price": "Free",
+      "original_price": null,
+      "ends_at": null,
+      "note": "免费榜候选，Apple 接口无价格历史，是否限免需 Muse 复核",
+      "source": "itunes-rss-tw"
+    },
+    {
+      "rank": 24,
+      "title": "台新銀行【行動銀行】",
+      "url": "https://apps.apple.com/tw/app/%E5%8F%B0%E6%96%B0%E9%8A%80%E8%A1%8C-%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8C/id388917170?uo=2",
+      "category": "財經",
+      "artist": "Taishin International Bank",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -623,10 +614,10 @@
     },
     {
       "rank": 25,
-      "title": "Threads",
-      "url": "https://apps.apple.com/tw/app/threads/id6446901002?uo=2",
-      "category": "社交",
-      "artist": "Instagram, Inc.",
+      "title": "HBO Max：串流播放電視節目和電影",
+      "url": "https://apps.apple.com/tw/app/hbo-max-%E4%B8%B2%E6%B5%81%E6%92%AD%E6%94%BE%E9%9B%BB%E8%A6%96%E7%AF%80%E7%9B%AE%E5%92%8C%E9%9B%BB%E5%BD%B1/id1666653815?uo=2",
+      "category": "娛樂",
+      "artist": "WarnerMedia Global Digital Services, LLC",
       "price": "Free",
       "original_price": null,
       "ends_at": null,
@@ -643,8 +634,29 @@
       "source": "gsc-homepage"
     },
     {
+      "title": "(FANS) Dune: Part Three",
+      "url": "https://www.gsc.com.my/movie/fans-dune-part-three",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
+      "title": "(SX Fans) (Infinity Vision)Avengers: Doomsday",
+      "url": "https://www.gsc.com.my/movie/sx-fans-infinity-visionavengers-doomsday",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
       "title": "(Infinity Vision) Avengers: Doomsday",
       "url": "https://www.gsc.com.my/movie/infinity-vision-avengers-doomsday",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
+      "title": "(4DX Doom Mode)(Infinity Vision) Avengers:Doomsday",
+      "url": "https://www.gsc.com.my/movie/4dx-doom-modeinfinity-vision-avengersdoomsday",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -671,8 +683,8 @@
       "source": "gsc-homepage"
     },
     {
-      "title": "King (Hindi)",
-      "url": "https://www.gsc.com.my/movie/king-hindi",
+      "title": "(SPECIAL) The Angry Birds Movie 3",
+      "url": "https://www.gsc.com.my/movie/special-the-angry-birds-movie-3",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -687,6 +699,13 @@
     {
       "title": "The Angry Birds Movie 3 (Malay)",
       "url": "https://www.gsc.com.my/movie/the-angry-birds-movie-3-malay",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
+      "title": "King (Hindi)",
+      "url": "https://www.gsc.com.my/movie/king-hindi",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -727,6 +746,13 @@
       "source": "gsc-homepage"
     },
     {
+      "title": "Kerambit",
+      "url": "https://www.gsc.com.my/movie/kerambit",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
       "title": "Irandu Vaanam",
       "url": "https://www.gsc.com.my/movie/irandu-vaanam",
       "release_date": null,
@@ -736,13 +762,6 @@
     {
       "title": "De4d Echoes",
       "url": "https://www.gsc.com.my/movie/de4d-echoes",
-      "release_date": null,
-      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
-      "source": "gsc-homepage"
-    },
-    {
-      "title": "Kerambit",
-      "url": "https://www.gsc.com.my/movie/kerambit",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -762,8 +781,8 @@
       "source": "gsc-homepage"
     },
     {
-      "title": "Hadoota",
-      "url": "https://www.gsc.com.my/movie/hadoota",
+      "title": "(Rerun) Thirupaachi",
+      "url": "https://www.gsc.com.my/movie/rerun-thirupaachi",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -776,6 +795,13 @@
       "source": "gsc-homepage"
     },
     {
+      "title": "Hadoota",
+      "url": "https://www.gsc.com.my/movie/hadoota",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
       "title": "Thagappan",
       "url": "https://www.gsc.com.my/movie/thagappan",
       "release_date": null,
@@ -783,15 +809,15 @@
       "source": "gsc-homepage"
     },
     {
-      "title": "(Rerun) Thirupaachi",
-      "url": "https://www.gsc.com.my/movie/rerun-thirupaachi",
+      "title": "(Late Show) Jumanji: Open World",
+      "url": "https://www.gsc.com.my/movie/late-show-jumanji-open-world",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
     },
     {
-      "title": "Makkal Kaavalan",
-      "url": "https://www.gsc.com.my/movie/makkal-kaavalan",
+      "title": "(Late Show)(Infinity Vision) Avengers: Doomsday",
+      "url": "https://www.gsc.com.my/movie/late-showinfinity-vision-avengers-doomsday",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -799,13 +825,6 @@
     {
       "title": "ENHYPEN VR CONCERT: DESTINY",
       "url": "https://www.gsc.com.my/movie/enhypen-vr-concert-destiny",
-      "release_date": null,
-      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
-      "source": "gsc-homepage"
-    },
-    {
-      "title": "(4DX Doom Mode)(Infinity Vision) Avengers:Doomsday",
-      "url": "https://www.gsc.com.my/movie/4dx-doom-modeinfinity-vision-avengersdoomsday",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -832,27 +851,6 @@
       "source": "gsc-homepage"
     },
     {
-      "title": "(FANS) Dune: Part Three",
-      "url": "https://www.gsc.com.my/movie/fans-dune-part-three",
-      "release_date": null,
-      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
-      "source": "gsc-homepage"
-    },
-    {
-      "title": "(SX Fans) (Infinity Vision)Avengers: Doomsday",
-      "url": "https://www.gsc.com.my/movie/sx-fans-infinity-visionavengers-doomsday",
-      "release_date": null,
-      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
-      "source": "gsc-homepage"
-    },
-    {
-      "title": "(SPECIAL) The Angry Birds Movie 3",
-      "url": "https://www.gsc.com.my/movie/special-the-angry-birds-movie-3",
-      "release_date": null,
-      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
-      "source": "gsc-homepage"
-    },
-    {
       "title": "(FANS) Expelled from Paradise: Resonance",
       "url": "https://www.gsc.com.my/movie/fans-expelled-from-paradise-resonance",
       "release_date": null,
@@ -874,8 +872,22 @@
       "source": "gsc-homepage"
     },
     {
-      "title": "Werwulf",
-      "url": "https://www.gsc.com.my/movie/werwulf",
+      "title": "(SPECIAL) Takluk 2: OP Daulat",
+      "url": "https://www.gsc.com.my/movie/special-takluk-2-op-daulat",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
+      "title": "(HERO)(SCREEN X)(INFINITY VISION)Avengers:Doomsday",
+      "url": "https://www.gsc.com.my/movie/heroscreen-xinfinity-visionavengersdoomsday",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
+      "title": "Mendua",
+      "url": "https://www.gsc.com.my/movie/mendua",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -911,6 +923,13 @@
     {
       "title": "Artificial",
       "url": "https://www.gsc.com.my/movie/artificial",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
+      "title": "Temple Of Wishes",
+      "url": "https://www.gsc.com.my/movie/temple-of-wishes",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -967,6 +986,13 @@
     {
       "title": "AH BOYS TO FIREFIGHTERS",
       "url": "https://www.gsc.com.my/movie/ah-boys-to-firefighters",
+      "release_date": null,
+      "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
+      "source": "gsc-homepage"
+    },
+    {
+      "title": "Mad Mad World",
+      "url": "https://www.gsc.com.my/movie/mad-mad-world",
       "release_date": null,
       "note": "GSC Now Showing/Advance/Coming Soon 混合列表，与昨日 diff 判断新增",
       "source": "gsc-homepage"
@@ -1269,7 +1295,7 @@
   "errors": [
     {
       "source": "steam-excluded-non-game",
-      "error": "已过滤非本体 -100% 条目: The Holiday Express(dlc), Train Sim World® 7: Metrolink Holiday Train Pack(dlc)"
+      "error": "已过滤非本体 -100% 条目: Train Sim World® 7: Metrolink Holiday Train Pack(dlc), The Holiday Express(dlc)"
     }
   ]
 }
